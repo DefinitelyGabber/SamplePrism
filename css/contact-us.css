@@ -1,0 +1,200 @@
+body {
+    font-family: 'Lora', serif;
+    background-color: #FAF7F2;
+    overflow-x: hidden;
+}
+
+header{
+    background-color: #1b1b1b;
+    color: #FB6C00;
+    padding-top: 15px;
+}
+
+a {
+    text-decoration: none; 
+    color: inherit;
+    display: block;  
+    text-align: center; 
+}
+
+header h1{
+    font-family: 'Great Vibes', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    padding-left: 15px;
+}
+
+
+.nav-buttons div {
+    text-align: center;
+    padding: 10px 20px;
+    font-weight: 700;
+    transition: all 0.3s ease-out;
+}
+
+.nav-buttons div:hover {
+    background-color: #FB6C00;
+    color: #fff;
+    transition: all 0.5s ease-out;
+}
+
+.nav-buttons .active{
+    background-color: #FB6C00;
+    color: #fff;
+}
+
+.nav-buttons div:active {
+    scale: 0.97;
+    transition: all 0.3s ease-out;
+}
+
+
+
+.intro-text h2{
+    font-family: 'Federant', serif;
+}
+
+.intro-text p{
+    color: #51483f;
+}
+
+.main-content hr{
+    margin-top: 25px;
+    padding-bottom: 10px;
+}
+
+
+
+
+.left-card{
+    background-color: #FFEEB3;
+    border: 2px solid #F2D785;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    height: 100%;
+}
+
+.left-card h4{
+    font-family: 'Federant', serif;
+    color: #2B1D0E;
+}
+
+.left-hr{
+    margin: 0px;
+}
+
+
+
+.socmed-buttons a{
+    text-align: center;
+    padding: 10px 20px;
+    font-weight: 700;
+    transition: all 0.3s ease-out;
+    border-radius: 5px;
+}
+
+.socmed1{
+    background-color: #d62e9e;
+    background-image: linear-gradient(to bottom right, #d62e9e, #dcc240, #d62e9e);
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+    color: #fff;
+    transition: all 0.3s ease-out;
+}
+
+.socmed1:hover{
+    scale: 105%;
+    background-position: 100% 100%;
+    color: #fff;
+    transition: all 0.3s ease-out;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.socmed1:active{
+    scale: 97%;
+    transition: all 0.3s ease-out;
+}
+
+.socmed2{
+    background-color: #3b5998;
+    background-image: linear-gradient(to bottom right, #3b5998, #263965, #3b5998, #263965);
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+    color: #fff;
+}
+
+.socmed2:hover{
+    scale: 105%;
+    background-position: 100% 100%;
+    color: #fff;
+    transition: all 0.3s ease-out;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.socmed2:active{
+    scale: 97%;
+    transition: all 0.3s ease-out;
+}
+
+.socmed3{
+    background-color: #000000;
+    background-image: linear-gradient(to bottom right, #26d5de, #000000, #d62e31);
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+    color: #fff;
+    transition: all 0.3s ease-out;
+}
+
+.socmed3:hover{
+    scale: 105%;
+    background-position: 100% 100%;
+    color: #fff;
+    transition: all 0.3s ease-out;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.socmed3:active{
+    scale: 97%;
+    transition: all 0.3s ease-out;
+}
+
+
+
+.right-card{
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    height: 100%;
+}
+
+.right-card h4{
+    font-family: 'Federant', serif;
+    color: #2B1D0E;
+}
+
+label span{
+    color:#d62e31
+}
+
+
+.footer {
+    background-color: #2F2F2F;
+    padding: 20px;
+    text-align: center;
+    font-size: 1rem;
+    color: #fff;
+}
+
+
+@media (max-width: 480px) {
+    .nav-buttons div {
+        padding: 10px 8px;
+        font-size: 0.9rem;
+    }
+
+    .socmed-buttons a {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    #contactForm button[type="submit"] {
+        width: 100%;
+    }
+}

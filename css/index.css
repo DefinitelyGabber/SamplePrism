@@ -1,0 +1,243 @@
+body {
+    font-family: 'Lora', serif;
+    background-color: #FAF7F2;
+    overflow-x: hidden;
+}
+
+header{
+    background-color: #1b1b1b;
+    color: #FB6C00;
+    padding-top: 15px;
+}
+
+a {
+    text-decoration: none; 
+    color: inherit;
+    display: block;  
+    text-align: center; 
+}
+
+header h1{
+    font-family: 'Great Vibes', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    padding-left: 15px;
+}
+
+
+.nav-buttons div {
+    text-align: center;
+    padding: 10px 20px;
+    font-weight: 700;
+    transition: all 0.3s ease-out;
+}
+
+.nav-buttons div:hover {
+    background-color: #FB6C00;
+    color: #fff;
+    transition: all 0.5s ease-out;
+}
+
+.nav-buttons .active{
+    background-color: #FB6C00;
+    color: #fff;
+}
+
+.nav-buttons div:active {
+    scale: 0.97;
+    transition: all 0.3s ease-out;
+}
+
+
+
+
+
+
+.hero-section {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)), url('https://theartofeducation.edu/wp-content/uploads/2020/07/Pic-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-section-text {
+    font-family: 'Great Vibes', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #000000;
+    background-color: rgba(255, 255, 255, 0.55);
+    padding: 15px 40px;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+
+
+
+
+.info {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.info-image {
+    max-width: 50%;
+    height: auto;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.482);
+    transition: all 0.5s ease-out;
+}
+
+.info-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-right: 20px;
+}
+
+.info-image:hover {
+    scale: 1.05;
+    transition: all 0.5s ease-out;
+}
+
+
+
+
+.highlight {
+    font-family: 'Lora';
+    background-color: #FB6C00;
+    color: #fff;
+    padding: 30px 10px;
+    text-align: center;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.55);
+    transition: all 0.5s ease-out;
+}
+
+.highlight h4:hover {
+    scale: 1.03;
+    transition: all 0.5s ease-out;
+}
+
+.highlight h4:active {
+    scale: 0.97;
+    transition: all 0.3s ease-out;
+}
+
+
+
+
+
+.featured-products {
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.featured-products div{
+    align-items: center;
+    margin-top: 20px;
+    transition: all 0.5s ease-out;
+}
+
+/* Card sizing */
+.featured-products div div {
+    /* min-width: 250px;  */
+    /* min-height: 300px; */
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.featured-products div div:hover{
+    background-color: #F9B637;
+    scale: 1.05;
+    transition: all 0.5s ease-out;
+}
+.featured-products div div:active{
+    background-color: #ffffff;
+    scale: 0.97;
+    transition: all 0.3s ease-out;
+}
+
+.card img{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.footer {
+    background-color: #2F2F2F;
+    padding: 20px;
+    text-align: center;
+    font-size: 1rem;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 260px;
+        padding: 30px 15px;
+    }
+
+    .hero-section-text {
+        font-size: 2.2rem;
+        padding: 12px 24px;
+    }
+
+    .info {
+        padding: 25px 15px;
+        font-size: 1.05rem;
+    }
+
+    .info-image {
+        max-width: 75%;
+    }
+
+    .info-right {
+        padding-right: 0;
+    }
+
+    .featured-products {
+        padding: 25px 15px;
+    }
+
+    .featured-products div div {
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-buttons div {
+        padding: 10px 8px;
+        font-size: 0.9rem;
+    }
+
+    .hero-section-text {
+        font-size: 1.85rem;
+        padding: 10px 20px;
+    }
+
+    .info-image {
+        max-width: 90%;
+    }
+}

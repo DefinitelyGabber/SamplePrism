@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Load Custom Stylesheet Last -->
+    <link rel="stylesheet" href="css/contact-us.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Federant&family=Great+Vibes&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container-fluid px-0">
+            <div class="container-fluid logo-container">
+                <h1 class="brand">Prism</h1>
+            </div>
+
+            <div class="d-flex nav-buttons">
+                <a href="index.html" class="flex-fill"><div class="home">Home</div></a>
+                <a href="product-catalog.html" class="flex-fill"><div class="products">Products</div></a>
+                <a href="contact-us.html" class="flex-fill active"><div class="contact">Contact Us</div></a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Main Content Containers -->
+    <div class="py-5">
+        <div class="container main-content">
+
+            <!-- Introductory Text -->
+            <div class="container intro-text text-center">
+                <h2 class="display-5 fw-bold">Get in Touch</h2>
+                <p>Have a question about our art supplies, custom stationery bundles, or an existing order? <br> Reach out and our studio team will reply within one business day.</p>
+            </div>
+
+            <hr>
+
+            <div class="row gy-4 align-items-stretch">
+                <!-- Left Card - Contact Details -->
+                <div class="left col-lg-5">
+                    <div class="left-card card p-4">
+                        <h4>Support Details</h4>
+                        <p>Visit our stationery studio or connect with us online for product recommendations and bulk school or office orders.</p>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-items-start mb-3">
+                                <div>
+                                    <strong>Studio Address</strong><br>
+                                    <span>Unit 204, Artistry Lane, Sampaloc, Manila, Philippines</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start mb-3">
+                                <div>
+                                    <strong>Email Support</strong><br>
+                                    <span>prismsupport@gmail.com</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start">
+                                <div>
+                                    <strong>Phone / Viber</strong><br>
+                                    <span>+63 987 654 3210</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start">
+                                <div>
+                                    <strong>Store Hours</strong><br>
+                                    <span>Monday - Friday: 9:00 AM - 5:00 PM</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <hr class="left-hr">
+
+                        <div class="d-flex flex-wrap gap-2 socmed-buttons">
+                            <a href="https://www.instagram.com" class="flex-fill socmed1"><div>Instagram</div></a>
+                            <a href="https://www.facebook.com" class="flex-fill socmed2"><div>Facebook</div></a>
+                            <a href="https://www.tiktok.com" class="flex-fill socmed3"><div>TikTok</div></a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Card - Support Form with Validation -->
+                <div class="right col-lg-7">
+                    <div class="right-card card p-4">
+                        <h4>Send Us A Message:</h4>
+
+
+                        <form id="contactForm" novalidate>
+
+                            <div class="mb-3">
+                                <label for="userName" class="form-label">Full Name<span>*</span></label>
+                                <input type="text" class="form-control" id="userName" name="userName" placeholder="Juan Dela Cruz" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="userEmail" class="form-label">Email Address<span>*</span></label>
+                                <input type="email" class="form-control" id="userEmail" name="userEmail" placeholder="juan@example.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="topicSelect" class="form-label">Topic<span>*</span></label>
+                                <select class="form-select" id="topicSelect" name="topicSelect" required>
+                                <option value="" selected disabled>Choose a topic...</option>
+                                <option value="order">Order Inquiry</option>
+                                <option value="product">Product Question</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="userMessage" class="form-label">Message<span>*</span></label>
+                                <textarea class="form-control" id="userMessage" name="userMessage" rows="3" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+
+
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>John Rafael Que - FEU Tech &copy; 2026 Prism. All rights reserved.</p>
+    </div>
+
+
+    <!-- Sweet Alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Form Validation JS -->
+    <script src="js/contact-us.js" defer></script>
+
+
+</body>
+
+
+</html>
