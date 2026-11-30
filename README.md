@@ -5,6 +5,7 @@ Prism is a front-end e-commerce website created by John Rafael Que, enrolled in 
 Designed for students, artists, and stationery enthusiasts, the site showcases curated art and writing supplies—including micro-pens, brush markers, watercolor pads, notebooks, washi tapes, and stickers—through a cohesive, user-friendly online storefront.
 
 ## Live Links
+Public Repository: https://github.com/DefinitelyGabber/SamplePrism
 Live GitHub Pages Website: https://definitelygabber.github.io/SamplePrism/
 
 
